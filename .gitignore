@@ -1,6 +1,10 @@
+# raw data doesn't belong on git
 data/
-.DS_Store
+# logs (keep the folder)
+log/*
+!log/.gitkeep
+# R / OS clutter
 .Rhistory
 .RData
-.quarto/
-*_files/
+.Rproj.user/
+.DS_Store
