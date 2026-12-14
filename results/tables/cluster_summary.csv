@@ -1,0 +1,7 @@
+cluster,n_genes,n_core,modal_class
+1,715,429,Late-onset
+2,950,691,Transient
+3,1242,932,Sustained
+4,878,569,Transient
+5,928,614,Transient
+6,675,449,Transient
