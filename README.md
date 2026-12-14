@@ -1,5 +1,7 @@
 # Time-course clustering of NP-siRNA responses in mesenchymal stem cells (GSE87497)
 
+All files and Talapas outputs are available https://github.com/katiezobus/timecourse_finalproject/tree/main
+
 ## What this project is
 Malcolm et al. (2016; corresponding author D. Benoit) profiled human bone marrow-derived
 mesenchymal stem cells (Illumina HiSeq 2500) after nanoparticle-mediated siRNA (NP-siRNA)
