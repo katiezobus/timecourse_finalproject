@@ -116,7 +116,9 @@ save_plot(p3, "fig3_class_counts", 6, 4)
 # Figure 4: example genes with error bars (mean +/- SD of the 3 replicates)
 # Pick the 3 strongest genes in each response type
 top <- res %>%
-  filter(class %in% c("Transient", "Sustained", "Late-onset")) %>%
+  filter((class == "Transient"  & abs(lfc_D14) < 0.5) |
+         (class == "Sustained") |
+         (class == "Late-onset" & abs(lfc_D1) < 0.5 & abs(lfc_D5) < 0.5)) %>%
   mutate(size = pmax(abs(lfc_D1), abs(lfc_D5), abs(lfc_D14))) %>%
   group_by(class) %>%
   slice_max(size, n = 3, with_ties = FALSE) %>%

@@ -11,6 +11,7 @@ Design: 21 samples, 7 groups x 3 biological replicates: Day 0 baseline; Day 1, 5
 untreated (NT) and NP-siRNA treated (Trxt).
 
 Pipeline:
+
 0. Install packages (ensure data is copied over if not already)
 1. Read the FPKM table and parse sample metadata
 2. Filter low-expression genes (FPKM >= 1 in >= 3 samples), log2(FPKM + 1)
@@ -52,8 +53,8 @@ Run every script from the project root. Outputs appear in `results/tables/` and
 ## Key outputs
 - `results/tables/gene_trajectory_clusters.csv`: per-gene effects, cluster, membership, class
 - `results/tables/cluster_summary.csv`, `cluster_by_class.csv`
-- `results/figures/fig1_cluster_trajectories`, `fig2_effect_heatmap`, `fig3_sample_heatmap`,
-  `fig4_class_counts`, `fig5_example_genes`
+- `results/figures/fig1_cluster_trajectories`, `fig2_effect_heatmap`,
+  `fig3_class_counts`, `fig4_example_genes`
 
 ## Notes and limitations
 - Input is FPKM (not raw counts); limma is applied to log2(FPKM + 1).
@@ -61,6 +62,21 @@ Run every script from the project root. Outputs appear in `results/tables/` and
 - Timepoints are unevenly spaced (0, 1, 5, 14 d); clustering treats them as ordered points.
 - Randomness is controlled with `set.seed(42)`.
 - AI Disclosure: AI was used as a tool to assist in executing the analysis (since I'm still learning how to use R). Ideation of analysis pipeline was developed by the author. Furthermore, I spilled water all over my laptop and so I am using Emma H.'s laptop to complete this, pulling what I completed from my OneDrive onto my GitHub.
+
+## Data interpretation 
+## Results summary
+Of 14,617 expressed genes, 5,388 (37%) responded to NP-siRNA (adjusted p < 0.05, |log2FC| >= 0.5 at day 1, 5 or 14): 3,068 up, 2,320 down.
+
+| Class | Genes | Share |
+|---|---|---|
+| Transient (gone by day 14) | 2,940 | 55% |
+| Sustained (still changed at day 14) | 1,674 | 31% |
+| Late-onset (first changes at day 14) | 606 | 11% |
+| Sign-reversing / unclassified | 168 | 3% |
+
+Six trajectory clusters (K = 6) include an early increase that returns to baseline, a day-5 peak, early decreases that partly recover, and a persistent decrease from day 5 (see `fig1_cluster_trajectories.png`).
+
+To note: FPKM input with n = 3 per group; "transient" means not significant at day 14, not proven back to baseline.
 
 ## Reference
 Malcolm DW, et al. Evaluating side effects of nanoparticle-mediated siRNA delivery to
