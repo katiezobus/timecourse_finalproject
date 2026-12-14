@@ -1,0 +1,11 @@
+name: timecourse
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - r-base>=4.2
+  - r-tidyverse
+  - r-pheatmap
+  - r-e1071
+  - bioconductor-limma
