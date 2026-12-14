@@ -1,0 +1,10 @@
+Job ID: 49341760
+Cluster: talapas
+User/Group: kzobus/uoregon
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:18
+CPU Efficiency: 78.26% of 00:00:23 core-walltime
+Job Wall-clock time: 00:00:23
+Memory Utilized: 380.52 MB
+Memory Efficiency: 4.64% of 8.00 GB (8.00 GB/node)
