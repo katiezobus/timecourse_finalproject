@@ -63,7 +63,6 @@ Run every script from the project root. Outputs appear in `results/tables/` and
 - Randomness is controlled with `set.seed(42)`.
 - AI Disclosure: AI was used as a tool to assist in executing the analysis (since I'm still learning how to use R). Ideation of analysis pipeline was developed by the author. Furthermore, I spilled water all over my laptop and so I am using Emma H.'s laptop to complete this, pulling what I completed from my OneDrive onto my GitHub.
 
-## Data interpretation 
 ## Results summary
 Of 14,617 expressed genes, 5,388 (37%) responded to NP-siRNA (adjusted p < 0.05, |log2FC| >= 0.5 at day 1, 5 or 14): 3,068 up, 2,320 down.
 
