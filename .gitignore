@@ -1,0 +1,6 @@
+data/
+.DS_Store
+.Rhistory
+.RData
+.quarto/
+*_files/
